@@ -31,5 +31,11 @@
     "esbuild@0.28.2": true,
     "prisma@6.19.3": true,
     "@prisma/client@6.19.3": true
+  },
+  "overrides": {
+    "@prisma/config": {
+      "deepmerge-ts": "8.0.2",
+      "effect": "3.22.6"
+    }
   }
 }
